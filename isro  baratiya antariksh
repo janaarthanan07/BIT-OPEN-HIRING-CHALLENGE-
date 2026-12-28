@@ -1,0 +1,194 @@
+{
+  "nbformat": 4,
+  "nbformat_minor": 0,
+  "metadata": {
+    "colab": {
+      "provenance": [],
+      "authorship_tag": "ABX9TyP6xRGPY7N4M4mi98VYZMRT",
+      "include_colab_link": true
+    },
+    "kernelspec": {
+      "name": "python3",
+      "display_name": "Python 3"
+    },
+    "language_info": {
+      "name": "python"
+    }
+  },
+  "cells": [
+    {
+      "cell_type": "markdown",
+      "metadata": {
+        "id": "view-in-github",
+        "colab_type": "text"
+      },
+      "source": [
+        "<a href=\"https://colab.research.google.com/github/janaarthanan07/BIT-OPEN-HIRING-CHALLENGE-/blob/main/isro%20%20baratiya%20antariksh\" target=\"_parent\"><img src=\"https://colab.research.google.com/assets/colab-badge.svg\" alt=\"Open In Colab\"/></a>"
+      ]
+    },
+    {
+      "cell_type": "code",
+      "execution_count": 1,
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "JR3tu--WqF2w",
+        "outputId": "b32a724d-cbe7-4641-a0d6-e6f8cf6ea746"
+      },
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "===================================\n",
+            "   NVIDIA AI CHALLENGE - WEEK 1\n",
+            "===================================\n",
+            "Enter your name: janaarthanan M\n",
+            "Enter your college name: bannari amman institue of tech\n",
+            "\n",
+            "STUDENT INFORMATION\n",
+            "-------------------\n",
+            "Name: janaarthanan M\n",
+            "College: bannari amman institue of tech\n",
+            "\n",
+            "Python environment is working!\n",
+            "First baseline program completed successfully.\n"
+          ]
+        }
+      ],
+      "source": [
+        "print(\"===================================\")\n",
+        "print(\"   NVIDIA AI CHALLENGE - WEEK 1\")\n",
+        "print(\"===================================\")\n",
+        "\n",
+        "name = input(\"Enter your name: \")\n",
+        "college = input(\"Enter your college name: \")\n",
+        "\n",
+        "print(\"\\nSTUDENT INFORMATION\")\n",
+        "print(\"-------------------\")\n",
+        "print(\"Name:\", name)\n",
+        "print(\"College:\", college)\n",
+        "\n",
+        "print(\"\\nPython environment is working!\")\n",
+        "print(\"First baseline program completed successfully.\")"
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "print(\"===================================\")\n",
+        "print(\"     IBM CALL FOR CODE - WEEK 1\")\n",
+        "print(\"===================================\")\n",
+        "\n",
+        "name = input(\"Enter your name: \")\n",
+        "college = input(\"Enter your college name: \")\n",
+        "\n",
+        "print(\"\\nSTUDENT INFORMATION\")\n",
+        "print(\"-------------------\")\n",
+        "print(\"Name:\", name)\n",
+        "print(\"College:\", college)\n",
+        "\n",
+        "print(\"\\nIBM WEEK 1 BASELINE PROGRAM\")\n",
+        "print(\"---------------------------\")\n",
+        "print(\"Python environment is working!\")\n",
+        "print(\"Baseline programming assessment: 4/5\")\n",
+        "print(\"First IBM program completed successfully!\")\n"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "zlqkMRqgt4Y7",
+        "outputId": "b36f3daf-e563-4665-c408-d9448cb16012"
+      },
+      "execution_count": 2,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "===================================\n",
+            "     IBM CALL FOR CODE - WEEK 1\n",
+            "===================================\n",
+            "Enter your name: janaarthanan M\n",
+            "Enter your college name: bannari amman institue of tech\n",
+            "\n",
+            "STUDENT INFORMATION\n",
+            "-------------------\n",
+            "Name: janaarthanan M\n",
+            "College: bannari amman institue of tech\n",
+            "\n",
+            "IBM WEEK 1 BASELINE PROGRAM\n",
+            "---------------------------\n",
+            "Python environment is working!\n",
+            "Baseline programming assessment: 4/5\n",
+            "First IBM program completed successfully!\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "print(\"===================================\")\n",
+        "print(\"  ISRO BHARATIYA ANTARIKSH HACKATHON\")\n",
+        "print(\"===================================\")\n",
+        "\n",
+        "name = input(\"Enter your name: \")\n",
+        "college = input(\"Enter your college name: \")\n",
+        "\n",
+        "print(\"\\nSTUDENT INFORMATION\")\n",
+        "print(\"-------------------\")\n",
+        "print(\"Name:\", name)\n",
+        "print(\"College:\", college)\n",
+        "\n",
+        "print(\"\\nISRO BAH WEEK 1 BASELINE PROGRAM\")\n",
+        "print(\"--------------------------------\")\n",
+        "print(\"Python environment is working!\")\n",
+        "print(\"Baseline programming assessment: 4/5\")\n",
+        "print(\"First ISRO Bharatiya Antariksh Hackathon program completed successfully!\")\n",
+        "\n",
+        "print(\"\\n===================================\")\n",
+        "print(\"   DREAM BIG! EXPLORE THE SPACE!\")\n",
+        "print(\"===================================\")"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "O57C8kw7169m",
+        "outputId": "84e63048-73b6-484d-80c0-72b36d91fc0b"
+      },
+      "execution_count": 3,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "===================================\n",
+            "  ISRO BHARATIYA ANTARIKSH HACKATHON\n",
+            "===================================\n",
+            "Enter your name:  janaarthanan M\n",
+            "Enter your college name: bannari amman institue of tech\n",
+            "\n",
+            "STUDENT INFORMATION\n",
+            "-------------------\n",
+            "Name:  janaarthanan M\n",
+            "College: bannari amman institue of tech\n",
+            "\n",
+            "ISRO BAH WEEK 1 BASELINE PROGRAM\n",
+            "--------------------------------\n",
+            "Python environment is working!\n",
+            "Baseline programming assessment: 4/5\n",
+            "First ISRO Bharatiya Antariksh Hackathon program completed successfully!\n",
+            "\n",
+            "===================================\n",
+            "   DREAM BIG! EXPLORE THE SPACE!\n",
+            "===================================\n"
+          ]
+        }
+      ]
+    }
+  ]
+}
